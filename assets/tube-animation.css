@@ -1,0 +1,28 @@
+/* Terada translation loop. All rules are scoped to the hero illustration. */
+@font-face{font-family:Terada Ethiopic;src:url('fonts/NotoSansEthiopic.ttf') format('truetype');font-weight:100 900;font-display:swap}
+.terada-tube{--tube-green:#18533f;--tube-letter:#f8f9f5;--tube-input:#476b59;--tube-wave:#d5ebdc;position:relative;isolation:isolate;width:100%;max-width:1120px;margin:24px auto 0;text-align:center;min-width:0}
+.terada-tube [hidden]{display:none!important}
+.terada-tube-stage{position:relative;width:100%;height:clamp(155px,22vw,252px);overflow:hidden;display:grid;place-items:center}
+.terada-tube-svg{width:100%;height:100%;display:block;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.terada-tube-svg text{font-family:inherit;font-weight:550;font-kerning:normal;letter-spacing:normal}
+.terada-tube-svg .tube-am,.tube-static-am{font-family:'Terada Ethiopic','Noto Sans Ethiopic',Kefa,Nyala,sans-serif}
+.terada-tube-svg .tube-am{fill:var(--tube-input)}
+.terada-tube-svg .tube-en{fill:var(--tube-letter)}
+.terada-tube-svg .tube-ribbon,.terada-tube-svg .tube-capsule{fill:var(--tube-green)}
+.terada-tube-svg .tube-ribbon{fill:none;stroke:var(--tube-green)}
+.terada-tube-svg .tube-wave{fill:var(--tube-wave)}
+.terada-tube-svg .tube-line{fill:none;stroke:var(--tube-input);opacity:.15}
+.terada-tube-static{display:flex;align-items:center;justify-content:center;gap:clamp(8px,3vw,30px);padding:12px 8px;width:100%;color:var(--tube-input);font-size:clamp(14px,2vw,21px);font-weight:550}
+.tube-static-en{background:var(--tube-green);color:var(--tube-letter);border-radius:100px;padding:9px 14px}
+.tube-static-wave{flex:none;width:clamp(42px,10vw,120px);height:42px;background:var(--tube-green);border-radius:40px;padding:9px;color:var(--tube-wave)}
+.terada-tube-control{display:flex;align-items:center;justify-content:center;gap:8px;margin:-2px auto 0;color:var(--muted);font-size:12px;line-height:1.5}
+.terada-tube-control button{background:transparent;color:var(--muted);border:1px solid var(--line);border-radius:50%;width:32px;height:32px;display:grid;place-items:center;padding:0;flex:none}
+.terada-tube-control button:hover{color:var(--green);background:var(--mint)}
+.terada-tube-control svg{width:14px;height:14px;fill:currentColor;stroke:none}
+/* Replace the previous decorative script/weave only on enhanced homepages. */
+.hero.terada-tube-hero > .heritage-script{display:none!important}
+.hero.terada-tube-hero::after{display:none!important;content:none!important}
+.hero.terada-tube-hero{padding-bottom:24px}
+@media(max-width:600px){.terada-tube{margin-top:12px}.terada-tube-stage{height:clamp(155px,47vw,200px)}.terada-tube-static{gap:8px;font-size:13px}.tube-static-en{padding:7px 9px}.terada-tube-control{font-size:11px}}
+@media(prefers-color-scheme:dark){.terada-tube{--tube-green:#28634d;--tube-letter:#f6fcf8;--tube-input:#b3d1c0;--tube-wave:#e1f6e8}}
+@media(forced-colors:active){.terada-tube{--tube-green:CanvasText;--tube-letter:Canvas;--tube-input:CanvasText;--tube-wave:Canvas}.terada-tube-svg{mask-image:none;-webkit-mask-image:none}}

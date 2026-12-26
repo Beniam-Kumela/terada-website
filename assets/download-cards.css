@@ -1,0 +1,39 @@
+/* Terada compact download cards: scoped to the download page. */
+.compact-downloads {max-width: 800px; margin-inline:auto; padding-bottom: 38px;}
+.compact-downloads .page-head {text-align:center;padding:44px 0 23px;}
+.compact-downloads .page-head h1 {font-size:clamp(36px,5vw,56px);margin:0 0 8px;}
+.compact-downloads .page-head p {margin-inline:auto;font-size:16px;}
+.compact-release-line {display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;margin-top:12px;font-size:13px;color:var(--muted);}
+.compact-release-line [data-compact-version] {color:var(--ink);font-weight:600;}
+.compact-downloads .download-list {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;border:0;margin:0;}
+.compact-downloads .release {display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:10px;padding:18px;border:1px solid var(--line);border-radius:14px;background:var(--surface);min-width:0;scroll-margin-top:24px;}
+.compact-downloads .release.is-platform-match {border-color:var(--accent);box-shadow:0 0 0 1px var(--accent);}
+.compact-platform-heading {display:flex;align-items:center;gap:12px;min-width:0;}
+.compact-platform-heading img {width:32px;height:32px;object-fit:contain;flex:none;}
+.compact-platform-heading h2 {font-size:21px;letter-spacing:-.025em;line-height:1.3;margin:0;}
+.compact-downloads .release .release-requirements {margin:0;line-height:1.6;}
+.compact-downloads .release-actions {display:block;width:100%;margin-top:auto;text-align:center;}
+.compact-downloads .compact-download-button {display:flex;flex-direction:column;gap:3px;width:100%;min-height:58px;padding:9px 12px;line-height:1.25;white-space:normal;text-align:center;}
+.compact-downloads .compact-button-meta {font-size:12px;font-weight:450;opacity:.9;font-variant-numeric:tabular-nums;}
+.compact-downloads .release-meta {font-size:12px;text-align:center;}
+.compact-downloads .compact-platform-match {font-size:11px;font-weight:600;color:var(--green);margin-left:auto;text-align:right;max-width:34%;line-height:1.45;}
+.compact-downloads .compact-help {text-align:center;margin:20px auto 0;max-width:660px;}
+.compact-downloads .compact-help p {font-size:13px;margin:7px 0;}
+.compact-downloads .compact-help a {font-weight:600;}
+.compact-downloads .notice {margin:0 0 14px;padding:10px 14px;font-size:13px;}
+.compact-downloads .compact-notarization {font-size:12px!important;}
+@media(prefers-color-scheme:dark){.compact-platform-heading img[data-monochrome] {filter:invert(1);}}
+@media(max-width:600px){.compact-downloads .download-list {grid-template-columns:minmax(0,1fr);gap:12px;}.compact-downloads .page-head {padding:30px 0 20px;}.compact-downloads .release {padding:16px;}.compact-downloads {padding-bottom:24px;}}
+
+
+/* Clean download grid */
+main.compact-downloads .download-list {
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 0;
+    max-width: 740px;
+    margin: 0 auto;
+    gap: 14px;
+}
