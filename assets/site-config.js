@@ -5,7 +5,7 @@ window.TERADA_SITE = {
   newsletterProvider: "Substack",
   privacyEffectiveDate: "", // YYYY-MM-DD, after review
   appStoreUrl: "",
-  research: { asrPaper: "https://github.com/Beniam-Kumela/amharic-asr-compression/blob/main/Kumela_Beniam_Towards_Efficient_On_Device_Amharic_ASR.pdf", asrCode: "https://github.com/Beniam-Kumela/amharic-asr-compression", asrWeights: "https://huggingface.co/beniam1/amharic-asr-303m" },
+  research: { asrPaper: "https://doi.org/10.20944/preprints202612.3002.v1", asrCode: "https://github.com/Beniam-Kumela/amharic-asr-compression", asrWeights: "https://huggingface.co/beniam1/amharic-asr-303m" },
   // Real app media. Paths also appear in index.html for no-JS posters; keep in sync.
   demos: {
     live: {image: "assets/demos/terada-live.webp", video: "assets/demos/terada-live.mp4", captions: ""},
